@@ -11,9 +11,6 @@ A 2D platformer game built using C++ and the SFML library. This project was crea
 - **Clean Architecture**: Designed entirely with OOP principles including encapsulation, inheritance, and polymorphism for Entities, Players, and Game States.
 
 ## Screenshots
-
-*(Add your screenshots to the `screenshots/` folder, making sure the names match the ones below or update the links here)*
-
 *Placeholder for Main Menu:*
 ![Main Menu](screenshots/menu.png)
 
